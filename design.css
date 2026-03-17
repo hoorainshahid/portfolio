@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.dancing-script-uniquifier {
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    src: url('fonts/Poppins-Regular.ttf');
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Poore page ka background image */
+body {
+    font-family: 'Poppins';
+    padding-top: 100px;
+    background-image: url("./images/bgg.png");
+    background-size: cover;
+    /* image poora cover kare */
+    background-repeat: no-repeat;
+    /* image repeat na ho */
+    background-position: center;
+    /* center me place ho */
+    height: 100vh;
+    /* poori height cover kare */
+    margin: 0;
+    background-attachment: fixed;
+    color: #d8d8d9;
+    background-color: #263e42;
+    background-color: #051622;
+
+}
+h1 {
+    /* font-family: 'Dancing Script', cursive; */
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+.guithub {
+    width: 80px;
+    margin-left: 60px;
+    border-radius: 5px;
+    border: none;
+    background-color: #315a57;
+
+}
+
+.navbar i {
+    font-size: 24px;
+    /* color: aliceblue; */
+    color: #d8d8d9;
+}
+
+.nav-item:hover {
+    border-bottom: 1px solid #1ba098;
+}
+
+.nav-item a {
+    transition: 5s;
+    color: #d8d8d9 !important;
+    font-size: 22px;
+    /* border-bottom: 4px solid #1ba098; */
+
+}
+
+.nav-item a:hover {
+    color: #1ba098 !important;
+
+}
+
+.navbar i:hover {
+    color: #1ba098;
+}
+ span{
+        color: #1ba098 !important;
+
+}
+.download-btn {
+    text-decoration: none;
+    background: linear-gradient(45deg, #1ba098);
+    color: white;
+    padding: 8px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    margin-top: 30px;
+    text-transform: uppercase;
+}
+
+.download-btn:hover {
+    transform: scale(1.1);
+}
+
+.navbar {
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+    background-color: #263e42;
+    background-color: #1e182e;
+}
+
+.container-1 {
+    /* background-color: aquamarine; */
+    width: 100%;
+    height: 120vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    /* align-items: center;     vertical center */
+    flex-wrap: wrap;
+    background: transparent;
+}
+
+.container-2 {
+    /* background-color: rgb(127, 255, 159); */
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    align-items: center;
+    /* vertical center */
+}
+
+.container-3 {
+    /* background-color: rgb(255, 146, 127); */
+    width: 100%;
+    height: 50vh;
+    text-align: center;
+}
+
+
+.first-child {
+    /* background-color: rgb(241, 245, 22); */
+    width: 40%;
+    height: 80vh;
+    font-weight: 1200;
+
+}
+
+.sec-child {
+    /* background-color: #cfcfd4; */
+    width: 40%;
+    height: 80vh;
+}
+
+.first-child h1 {
+    margin-top: 140px;
+}
+
+.sec-child img {
+    width: 100%;
+    margin-top: 100px;
+}
+
+.fourth-child {
+    /* background-color: rgb(107, 107, 106); */
+    width: 20%;
+    height: 80vh;
+
+}
+
+.third-child {
+    width: 60%;
+    height: 80vh;
+    /* background-color: blueviolet; */
+}
+
+.fourth-child img {
+    width: 100%;
+    /* margin-top: 140px; */
+        box-shadow: 0 0 10px 5px #1e182e !important;
+    box-shadow:0 0 10px 5px #230e33 !important;
+    border-radius: 5px;
+
+}
+
+.find-me {
+    /* background-color: rgb(184, 184, 22); */
+    width: 100%;
+    height: 50vh;
+    padding-top: 50px;
+
+}
+
+.find-me button {
+    /* background-color: green; */
+    border: none;
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+    border: 2px solid #163b47;
+    border-radius: 50%;
+    /* box-shadow: 3px 4px #163b47 ; */
+
+}
+
+.find-me button i {
+    color: #163b47;
+    width: 100% !important;
+    font-size: 24px;
+
+}
+
+.find-me button:hover {
+    box-shadow: 10px 10px 10px 10px #888888;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.6);
+}
+
+
+/* Navbar link default color */
+.navbar .nav-link {
+    color: #d8d8d9 !important;
+    /* normal color */
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.navbar .nav-link:hover {
+    color: #1ba098 !important;
+    /* hover color */
+}
+
+#dark {
+    text-decoration: none;
+    color: white;
+    /* border-radius:50%; */
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    width: 60px;
+    color: black;
+    height: 60px;
+
+}
+
+
+/* Active link color */
+/* .navbar .nav-link.active {
+    color: #ff4d6d !important;
+} */

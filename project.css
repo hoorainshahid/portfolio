@@ -1,0 +1,32 @@
+.card {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    background-color: #161222;
+    /* border: 2px solid #1ba098; */
+    box-shadow: 0 0 10px 1px #1ba098 !important;
+    text-align: center;
+
+
+}
+
+.card img {
+    height: 150px;
+    width: 90%;
+}
+
+.card .btn {
+    background-color: #1ba098 !important;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+    box-shadow: 0 0 10px 5px #1ba098 !important;
+
+}
+
+.shadow {
+    height: 400px !important;
+}
